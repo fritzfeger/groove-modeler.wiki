@@ -1,0 +1,1 @@
+For a documentation (and a presentation of the project and some thoughts on the theory of groove) see [Groove Modeler Website](https://fritzfeger.github.io/groove-modeler-website/)
